@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-ink antialiased selection:bg-slate-900 selection:text-white;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0F172A;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* ==========================================================================
+   High-Performance, SEO-Ready Hardware-Accelerated Scroll Animations
+   ========================================================================== */
+
+/* By default (SSR/SEO/Bots/No-JS): Content is 100% visible immediately */
+[data-scroll],
+[data-reveal],
+.scroll-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+/* Progressive enhancement: Snappy, modern, zero-lag scroll transitions */
+html.js-scroll-ready [data-scroll],
+html.js-scroll-ready [data-reveal],
+html.js-scroll-ready .scroll-reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.35s ease-out, transform 0.35s ease-out;
+  will-change: opacity, transform;
+}
+
+html.js-scroll-ready [data-scroll="fade-left"] {
+  transform: translateX(-16px);
+}
+
+html.js-scroll-ready [data-scroll="fade-right"] {
+  transform: translateX(16px);
+}
+
+html.js-scroll-ready [data-scroll="scale-up"] {
+  transform: scale(0.98) translateY(10px);
+}
+
+/* Visible State triggered by IntersectionObserver */
+html.js-scroll-ready [data-scroll].is-visible,
+html.js-scroll-ready [data-reveal].is-visible,
+html.js-scroll-ready .scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0) translateX(0) scale(1);
+}
+
+/* Ensure Above-the-fold Hero content never hides or delays LCP */
+html.js-scroll-ready #hero,
+html.js-scroll-ready [aria-labelledby="hero-title"],
+html.js-scroll-ready [aria-labelledby="hero-heading"],
+html.js-scroll-ready .no-scroll-hide {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Fast, subtle stagger delay classes (max 100ms to eliminate visual lag) */
+html.js-scroll-ready [data-delay="100"] { transition-delay: 30ms; }
+html.js-scroll-ready [data-delay="150"] { transition-delay: 45ms; }
+html.js-scroll-ready [data-delay="200"] { transition-delay: 60ms; }
+html.js-scroll-ready [data-delay="250"] { transition-delay: 75ms; }
+html.js-scroll-ready [data-delay="300"] { transition-delay: 90ms; }
+html.js-scroll-ready [data-delay="350"] { transition-delay: 100ms; }
+html.js-scroll-ready [data-delay="400"] { transition-delay: 100ms; }
+
+/* Accessibility fallback */
+@media (prefers-reduced-motion: reduce) {
+  html.js-scroll-ready [data-scroll],
+  html.js-scroll-ready [data-reveal],
+  html.js-scroll-ready .scroll-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
