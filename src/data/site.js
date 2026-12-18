@@ -21,8 +21,8 @@ export const siteConfig = {
     'kolkata logistics company',
     'suryank logistic',
   ],
-  turnover: '₹50+ Cr.',
-  annualTurnover: '₹50+ Crores Annual Freight Turnover',
+  turnover: '₹3 Cr.',
+  annualTurnover: '₹3 Crores Annual Freight Turnover',
   contact: {
     proprietor: 'Gautam Choudhary',
     phone: '+91 7980003606',
@@ -44,6 +44,20 @@ export const navLinks = [
   { label: 'Contact Us', href: '/contact' },
 ];
 
+export const headquarter = {
+  id: 'kolkata-hq',
+  city: 'Kolkata Headquarter',
+  state: 'West Bengal',
+  hubName: 'Central Corporate Headquarter',
+  tag: 'Founder & Central Operations Desk',
+  contactPerson: 'Gautam Choudhary',
+  role: 'Founder & Proprietor',
+  phones: ['+91 79800 03606'],
+  rawPhones: ['+917980003606'],
+  address: '26/2, Armenian Street, Jhagra Kothi, Ground Floor, Kolkata - 700001',
+  badge: 'Central Headquarter',
+};
+
 export const warehouses = [
   {
     id: 'vapi',
@@ -54,22 +68,22 @@ export const warehouses = [
     contactPerson: 'Subodh Kumar Singh',
     phones: ['+91 93742 22251'],
     rawPhones: ['9374222251'],
-    address: '123, NS Path, Purani Bazar, Titagarh',
+    address: 'Plot No-136, Sima Pakagine Compound, GIDC 2nd Phase, Near Sima kanta, Vapi - 396195',
     badge: 'Manufacturing Hub',
     featured: false,
   },
   {
     id: 'kolkata',
-    city: 'Kolkata',
+    city: 'Kolkata Godown',
     state: 'West Bengal',
-    hubName: 'Kolkata Headquarter Hub',
-    tag: 'Central Operations & Headquarter',
+    hubName: 'Kolkata Godown & Dispatch Hub',
+    tag: 'Eastern Corridor Staging',
     contactPerson: 'Rinku Singh',
     phones: ['+91 70038 68267'],
     rawPhones: ['7003868267'],
-    address: '123, NS Path, Purani Bazar, Titagarh',
-    badge: 'Central Headquarter',
-    featured: true,
+    address: 'Near Pariwar Kanta, Star Battery Compound, Old Delhi Road, Dankuni, West Bengal',
+    badge: 'Kolkata Godown',
+    featured: false,
   },
   {
     id: 'ankleshwar',
@@ -80,7 +94,7 @@ export const warehouses = [
     contactPerson: 'Shakti',
     phones: ['+91 70147 45876', '+91 97262 11558'],
     rawPhones: ['7014745876', '9726211558'],
-    address: '123, NS Path, Purani Bazar, Titagarh',
+    address: 'Plot No - 2900/39, New Indiochem Compound, Opp. Cadila Gate No - 3, Near Atul Ltd., GIDC, Ankleshwar - 393002',
     badge: 'Linehaul Staging',
     featured: false,
   },
@@ -93,15 +107,15 @@ export const warehouses = [
     contactPerson: 'Amrendra Kumar Singh',
     phones: ['+91 81281 49165'],
     rawPhones: ['8128149165'],
-    address: '123, NS Path, Purani Bazar, Titagarh',
+    address: 'C/o - Sai Baba Express, Godown No. 23, Dhruv Compound - 2, Near Shyam Sangini Market, Saniya Ahemad Road, Saroli, Surat - 395010.',
     badge: 'Commercial Depot',
     featured: false,
   },
 ];
 
 export const stats = [
-  { value: '28+', label: 'States & UTs connected' },
-  { value: '100+', label: 'City godowns & hubs' },
+  { value: '3+', label: 'States & UTs connected' },
+  { value: '4+', label: 'City godowns & hubs' },
   { value: '100%', label: 'Dedicated truck fleet' },
   { value: '24/7', label: 'Dispatch & operations desk' },
 ];
@@ -193,7 +207,7 @@ export const processSteps = [
     step: '03',
     title: 'Linehaul Truck Transit',
     shortTitle: 'Transit',
-    text: 'Dedicated BharatBenz and multi-axle container fleet transports your freight across 28+ states via prioritized national corridors under continuous GPS monitoring.',
+    text: 'Dedicated TATA and multi-axle container fleet transports your freight across 3+ states via prioritized national corridors under continuous GPS monitoring.',
     actionText: 'Fleet Desk →',
     actionHref: 'tel:+917980003606',
     featured: false,
@@ -224,7 +238,7 @@ export const faqs = [
     id: 'faq-2',
     question: 'Which major routes and industrial corridors do you operate daily?',
     answer:
-      'Our primary daily linehaul routes connect western industrial corridors (Vapi, Ankleshwar, and Surat in Gujarat) directly with eastern commercial hubs (Kolkata, Titagarh, and West Bengal), extending transit coverage across 28+ states and Union Territories nationwide.',
+      'Our primary daily linehaul routes connect western industrial corridors (Vapi, Ankleshwar, and Surat in Gujarat) directly with eastern commercial hubs (Kolkata, Titagarh, and West Bengal), extending transit coverage across 3+ states nationwide.',
   },
   {
     id: 'faq-3',
@@ -236,7 +250,7 @@ export const faqs = [
     id: 'faq-4',
     question: 'What is the company’s annual turnover and operational scale?',
     answer:
-      'Suryank Logistic manages a total annual freight turnover exceeding ₹50+ Crores, operating a pan-India network of 100+ city godowns and staging hubs under the direct leadership of proprietor Gautam Choudhary.',
+      'Suryank Logistic manages a total annual freight turnover of ₹3 Crores, backed by 7 years of road freight experience and a network of 4+ city godowns and staging hubs across 3+ states under the direct leadership of proprietor Gautam Choudhary.',
   },
   {
     id: 'faq-5',

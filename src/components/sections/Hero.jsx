@@ -4,10 +4,10 @@ import RunningNumber from '@/components/ui/RunningNumber';
 import { siteConfig } from '@/data/site';
 
 const statsData = [
-  { value: '₹50+ Cr.', label: 'Annual Freight Turnover' },
-  { value: '99%', label: 'On-Time Delivery Rate' },
-  { value: '100+', label: 'City Godowns & Hubs' },
-  { value: '100%', label: 'Dedicated Fleet Safety' },
+  { value: '₹3 Cr.', label: 'Annual Freight Turnover' },
+  { value: '7 Yrs', label: 'Years of Experience' },
+  { value: '4+', label: 'City Godowns & Hubs' },
+  { value: '3+', label: 'States Connected' },
 ];
 
 export default function Hero() {
@@ -109,7 +109,7 @@ export default function Hero() {
                         Operational Freight Volume
                       </p>
                       <p className="text-xs sm:text-sm font-bold text-slate-900">
-                        <RunningNumber value="₹50+ Cr." /> Annual Turnover
+                        <RunningNumber value="₹3 Cr." /> Annual Turnover
                       </p>
                     </div>
                   </div>
@@ -131,7 +131,7 @@ export default function Hero() {
               </h2>
 
               <p className="mt-5 font-sans text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                Managing a total annual turnover exceeding <strong className="font-semibold text-slate-900"><RunningNumber value="₹50+ Crores" /></strong>, Suryank Logistic orchestrates domestic road haulage, dedicated Full Truckload (FTL), and strategic godown networks. Directing operations from our Kolkata headquarters with major staging hubs in Vapi, Ankleshwar, and Surat, we deliver uncompromised cargo safety, zero-loss transit, and verified on-time performance for commercial enterprises across 28+ states.
+                Managing a total annual turnover of <strong className="font-semibold text-slate-900"><RunningNumber value="₹3 Crores" /></strong> backed by <strong className="font-semibold text-slate-900"><RunningNumber value="7" /> years of experience</strong>, Suryank Logistic orchestrates domestic road haulage, dedicated Full Truckload (FTL), and strategic godown networks. Directing operations from our Kolkata headquarters with major staging hubs in Vapi, Ankleshwar, and Surat, we deliver uncompromised cargo safety, zero-loss transit, and verified on-time performance for commercial enterprises across 3+ states.
               </p>
 
               {/* Professional Value Badges */}
@@ -142,7 +142,7 @@ export default function Hero() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <span className="text-xs font-medium text-slate-700"><RunningNumber value="₹50+ Cr." /> Yearly Volume</span>
+                  <span className="text-xs font-medium text-slate-700"><RunningNumber value="₹3 Cr." /> Yearly Turnover</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <div className="w-6 h-6 rounded-full bg-slate-100 flex items-center justify-center flex-shrink-0 text-slate-900">
@@ -150,7 +150,7 @@ export default function Hero() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <span className="text-xs font-medium text-slate-700"><RunningNumber value="100+" /> Godowns &amp; Hubs</span>
+                  <span className="text-xs font-medium text-slate-700"><RunningNumber value="4+" /> Godowns &amp; Hubs</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <div className="w-6 h-6 rounded-full bg-slate-100 flex items-center justify-center flex-shrink-0 text-slate-900">
@@ -158,7 +158,7 @@ export default function Hero() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <span className="text-xs font-medium text-slate-700"><RunningNumber value="28+" /> States Fleet</span>
+                  <span className="text-xs font-medium text-slate-700"><RunningNumber value="3+" /> States Fleet</span>
                 </div>
               </div>
             </div>

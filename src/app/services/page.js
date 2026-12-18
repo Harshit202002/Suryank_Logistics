@@ -44,7 +44,7 @@ const detailedOfferings = [
   },
   {
     title: 'Strategic City Godowns & Warehouse Staging',
-    badge: '100+ Commercial Godowns',
+    badge: '4+ Commercial Godowns',
     desc: 'Extensive godown network situated in high-density industrial hubs including Kolkata, Vapi, Ankleshwar, and Surat for transit staging, sorting, and last-mile dispatch.',
     points: [
       'Dry, clean, and secure industrial warehouse storage space',

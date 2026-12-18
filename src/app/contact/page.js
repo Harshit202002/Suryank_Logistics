@@ -264,7 +264,7 @@ export default function ContactPage() {
                   </span>
                 </div>
                 <h3 className="font-sans text-2xl font-bold">
-                  Kolkata Corporate Desk
+                  Kolkata Headquarter
                 </h3>
                 <p className="text-xs text-slate-300 mt-1 leading-relaxed">
                   Managing executive operations, pan-India truck scheduling, and vendor relationships.
@@ -274,7 +274,7 @@ export default function ContactPage() {
                   <div className="flex items-start gap-3">
                     <UserIcon className="w-5 h-5 text-[#E5252A] flex-shrink-0 mt-0.5" />
                     <div>
-                      <p className="text-slate-400 text-xs">Proprietor:</p>
+                      <p className="text-slate-400 text-xs">Founder &amp; Proprietor:</p>
                       <p className="font-bold text-white text-sm">{siteConfig.contact.proprietor}</p>
                     </div>
                   </div>

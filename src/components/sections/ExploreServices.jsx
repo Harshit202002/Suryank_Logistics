@@ -19,7 +19,7 @@ const serviceSlides = [
     {
       id: 'godown',
       title: 'Strategic Godown Hubs & Staging',
-      tag: '(Pan-India · 100+ City Godowns)',
+      tag: '(Regional · 4+ City Godowns)',
       image: '/images/godown-network.jpg',
       alt: 'Spacious Indian logistics warehouse interior with inventory inspection on racking',
     },
@@ -101,25 +101,25 @@ export default function ExploreServices() {
             <div className="mt-10 grid grid-cols-3 gap-4 sm:gap-6 pt-8 border-t border-slate-100">
               <div>
                 <p className="font-sans text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0F172A] tracking-tight">
-                  <RunningNumber value="15+" /> <span className="text-[#94A3B8] font-bold text-base sm:text-xl lg:text-2xl">YR</span>
+                  <RunningNumber value="7" /> <span className="text-[#94A3B8] font-bold text-base sm:text-xl lg:text-2xl">YR</span>
                 </p>
                 <p className="mt-1.5 text-xs text-[#64748B] font-medium leading-relaxed">
-                  Of Road Freight Expertise
+                  Years of Experience
                 </p>
               </div>
 
               <div>
                 <p className="font-sans text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0F172A] tracking-tight">
-                  <RunningNumber value="28+" /> <span className="text-[#94A3B8] font-bold text-base sm:text-xl lg:text-2xl">ST</span>
+                  <RunningNumber value="3+" /> <span className="text-[#94A3B8] font-bold text-base sm:text-xl lg:text-2xl">ST</span>
                 </p>
                 <p className="mt-1.5 text-xs text-[#64748B] font-medium leading-relaxed">
-                  States &amp; UTs Connected
+                  States Connected
                 </p>
               </div>
 
               <div>
                 <p className="font-sans text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0F172A] tracking-tight">
-                  <RunningNumber value="100+" /> <span className="text-[#94A3B8] font-bold text-base sm:text-xl lg:text-2xl">GD</span>
+                  <RunningNumber value="4+" /> <span className="text-[#94A3B8] font-bold text-base sm:text-xl lg:text-2xl">GD</span>
                 </p>
                 <p className="mt-1.5 text-xs text-[#64748B] font-medium leading-relaxed">
                   City Godowns &amp; Hubs
@@ -209,14 +209,14 @@ export default function ExploreServices() {
           {/* Left: Manager Badge */}
           <div className="lg:col-span-4">
             <div className="flex items-center gap-4">
-              <div className="h-16 w-16 overflow-hidden rounded-2xl bg-slate-100 flex-shrink-0 shadow-sm relative">
+              <div className="h-16 w-16 overflow-hidden rounded-2xl bg-white border border-slate-200/90 flex-shrink-0 shadow-sm relative">
                 <LazyImage
-                  src="/images/service-manager.jpg"
-                  alt={siteConfig.contact.proprietor}
+                  src="/images/gautam-choudhary.jpg"
+                  alt={`${siteConfig.contact.proprietor} - Founder & Proprietor`}
                   fill
                   sizes="64px"
                   wrapperClassName="w-full h-full"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
               <div>
@@ -224,7 +224,7 @@ export default function ExploreServices() {
                   {siteConfig.contact.proprietor}
                 </p>
                 <p className="text-xs text-[#64748B] mt-0.5 font-medium">
-                  (Proprietor · Operations Desk)
+                  Founder &amp; Proprietor · Operations Desk
                 </p>
               </div>
             </div>

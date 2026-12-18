@@ -185,7 +185,7 @@ export default function Testimonials() {
             <span className="text-slate-300">·</span>
             <span className="inline-flex items-center gap-1.5">
               <WarehouseIcon className="w-4 h-4 text-[#E5252A]" />
-              <RunningNumber value="100+" /> City Godowns
+              <RunningNumber value="4+" /> City Godowns
             </span>
           </div>
         </div>

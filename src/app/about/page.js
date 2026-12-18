@@ -3,19 +3,19 @@ import Container from '@/components/ui/Container';
 import LazyImage from '@/components/ui/LazyImage';
 import RunningNumber from '@/components/ui/RunningNumber';
 import FoundationalValues from '@/components/sections/FoundationalValues';
-import { siteConfig, warehouses } from '@/data/site';
+import { siteConfig, warehouses, headquarter } from '@/data/site';
 
 export const metadata = {
   title: 'About Us | Suryank Logistic - Pan-India Road Freight & Warehouses',
   description:
-    'Learn about Suryank Logistic, founded by Gautam Choudhary in Kolkata. Moving commercial shipments across 28+ Indian States and 100+ city godowns.',
+    'Learn about Suryank Logistic, founded by Gautam Choudhary in Kolkata. 7 years of experience moving commercial shipments across 3+ Indian States and 4+ city godowns.',
   alternates: {
     canonical: '/about',
   },
   openGraph: {
     title: 'About Us | Suryank Logistic - Pan-India Road Freight & Warehouses',
     description:
-      'Learn about Suryank Logistic, founded by Gautam Choudhary in Kolkata. Moving commercial shipments across 28+ Indian States and 100+ city godowns.',
+      'Learn about Suryank Logistic, founded by Gautam Choudhary in Kolkata. 7 years of experience moving commercial shipments across 3+ Indian States and 4+ city godowns.',
     url: '/about',
   },
 };
@@ -60,20 +60,20 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             {/* Left: Leadership Card & Visual */}
             <div className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden bg-slate-900 shadow-2xl">
+              <div className="relative rounded-3xl overflow-hidden bg-slate-100 border border-slate-200/80 shadow-2xl">
                 <div className="aspect-[4/5] relative">
                   <LazyImage
-                    src="/images/service-manager.jpg"
-                    alt={siteConfig.contact.proprietor}
+                    src="/images/gautam-choudhary.jpg"
+                    alt={`${siteConfig.contact.proprietor} - Founder & Proprietor, Suryank Logistic`}
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                   <div
                     aria-hidden="true"
-                    className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/90 via-black/40 to-transparent"
+                    className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-slate-950/95 via-slate-950/55 to-transparent z-10 pointer-events-none"
                   />
-                  <div className="absolute inset-x-0 bottom-0 p-6 text-white">
+                  <div className="absolute inset-x-0 bottom-0 p-6 text-white z-20">
                     <p className="text-xs font-mono font-bold uppercase tracking-wider text-slate-300">
                       Founder &amp; Proprietor
                     </p>
@@ -101,7 +101,7 @@ export default function AboutPage() {
               </h2>
               <div className="mt-6 space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
                 <p>
-                  Delivering an annual freight turnover exceeding <strong className="text-[#0F172A]"><RunningNumber value="₹50+ Crores" /></strong>, Suryank Logistic was founded to solve the core challenges Indian manufacturers, vendors, and businesses face in freight movement: erratic transit schedules, damaged consignments, and lack of direct communication.
+                  Delivering an annual freight turnover of <strong className="text-[#0F172A]"><RunningNumber value="₹3 Crores" /></strong> with <strong className="text-[#0F172A]"><RunningNumber value="7" /> years of experience</strong>, Suryank Logistic was founded to solve the core challenges Indian manufacturers, vendors, and businesses face in freight movement: erratic transit schedules, damaged consignments, and lack of direct communication.
                 </p>
                 <p>
                   Operating from our primary commercial headquarters in Kolkata and regional staging hubs in Vapi, Ankleshwar, and Surat, we manage end-to-end transportation of industrial raw materials, finished consumer goods, parcels, and heavy consignments exclusively by road.
@@ -118,7 +118,7 @@ export default function AboutPage() {
                     Annual Turnover
                   </p>
                   <p className="font-mono text-sm font-bold text-[#0F172A]">
-                    <RunningNumber value="₹50+ Crores" />
+                    <RunningNumber value="₹3 Crores" />
                   </p>
                 </div>
                 <div>
@@ -169,6 +169,32 @@ export default function AboutPage() {
             <p className="mt-3 text-sm text-slate-600 leading-relaxed">
               Our core dispatch desks are situated in India’s most critical commercial corridors to ensure seamless linehaul transit.
             </p>
+          </div>
+
+          {/* Featured Kolkata Headquarter Card */}
+          <div className="mb-8 rounded-2xl bg-[#0F172A] text-white p-6 sm:p-7 shadow-lg flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span className="text-[11px] font-mono font-bold uppercase px-2.5 py-0.5 rounded-full bg-[#E5252A] text-white tracking-wider">
+                {headquarter.badge}
+              </span>
+              <h3 className="font-sans text-xl sm:text-2xl font-bold text-white mt-2">
+                {headquarter.city}
+              </h3>
+              <p className="text-xs text-slate-300 mt-1">
+                {headquarter.address}
+              </p>
+            </div>
+            <div className="sm:text-right text-xs text-slate-300 space-y-1 flex-shrink-0">
+              <p>
+                <strong className="text-white">{headquarter.role}:</strong> {headquarter.contactPerson}
+              </p>
+              <p>
+                <strong className="text-white">Phone:</strong>{' '}
+                <a href={`tel:${headquarter.rawPhones[0]}`} className="text-white font-bold hover:underline">
+                  {headquarter.phones[0]}
+                </a>
+              </p>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">

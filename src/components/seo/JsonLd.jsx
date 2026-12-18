@@ -18,7 +18,8 @@ export default function JsonLd() {
         founder: {
           '@type': 'Person',
           name: contact.proprietor,
-          jobTitle: 'Proprietor',
+          jobTitle: 'Founder & Proprietor',
+          image: `${url}/images/gautam-choudhary.jpg`,
         },
         address: {
           '@type': 'PostalAddress',

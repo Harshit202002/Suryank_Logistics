@@ -1,7 +1,8 @@
 'use client';
 
 import Container from '@/components/ui/Container';
-import { warehouses, siteConfig } from '@/data/site';
+import LazyImage from '@/components/ui/LazyImage';
+import { warehouses, headquarter, siteConfig } from '@/data/site';
 
 export default function WarehouseNetwork() {
   return (
@@ -31,6 +32,81 @@ export default function WarehouseNetwork() {
             >
               Key Warehouses &amp; Regional Logistics Hubs
             </h2>
+          </div>
+        </div>
+
+        {/* Featured Central Headquarter Card (Founder & Proprietor) */}
+        <div
+          data-scroll="fade-up"
+          className="mb-8 rounded-[28px] bg-[#0F172A] text-white p-6 sm:p-8 lg:p-10 shadow-xl shadow-slate-900/15 relative overflow-hidden"
+        >
+          <div
+            aria-hidden="true"
+            className="absolute -right-10 -bottom-10 w-48 h-48 opacity-10 pointer-events-none"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.3">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+          </div>
+
+          <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div className="flex flex-col sm:flex-row sm:items-center gap-5">
+              <div className="h-16 w-16 rounded-2xl overflow-hidden bg-white border border-white/20 flex-shrink-0 shadow-md relative">
+                <LazyImage
+                  src="/images/gautam-choudhary.jpg"
+                  alt={`${headquarter.contactPerson} - ${headquarter.role}`}
+                  fill
+                  sizes="64px"
+                  wrapperClassName="w-full h-full"
+                  className="object-cover object-top"
+                />
+              </div>
+              <div>
+                <div className="flex flex-wrap items-center gap-2.5 mb-1.5">
+                  <span className="text-[11px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#E5252A] text-white">
+                    {headquarter.badge}
+                  </span>
+                  <span className="text-[11px] font-mono text-slate-400">
+                    {headquarter.tag}
+                  </span>
+                </div>
+                <h3 className="font-sans text-2xl sm:text-[26px] font-bold text-white leading-tight">
+                  {headquarter.city}
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-200 mt-1 font-medium">
+                  <strong className="text-white">{headquarter.contactPerson}</strong> · {headquarter.role}
+                </p>
+                <p className="text-xs text-slate-400 mt-1 flex items-center gap-1.5">
+                  <svg className="w-3.5 h-3.5 text-[#E5252A] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  <span>{headquarter.address}</span>
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-col sm:flex-row lg:flex-col xl:flex-row items-start sm:items-center gap-3.5 flex-shrink-0">
+              <div className="lg:text-right">
+                <p className="text-[11px] font-mono uppercase tracking-wider text-slate-400">
+                  Founder Direct Desk
+                </p>
+                <a
+                  href={`tel:${headquarter.rawPhones[0]}`}
+                  className="text-lg sm:text-xl font-extrabold text-white hover:text-slate-200 transition-colors"
+                >
+                  {headquarter.phones[0]}
+                </a>
+              </div>
+              <a
+                href={`tel:${headquarter.rawPhones[0]}`}
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-white text-[#0F172A] hover:bg-slate-100 px-6 py-3 text-xs sm:text-sm font-bold shadow-md transition-all active:scale-95"
+              >
+                <span>Call Headquarter</span>
+                <span>→</span>
+              </a>
+            </div>
           </div>
         </div>
 
